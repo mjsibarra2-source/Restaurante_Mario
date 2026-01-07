@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1765358705116,
+    "name": "Mário Ibarra",
+    "email": "mjsibarra2@gmail.com",
+    "password": "1234",
+    "role": "gestor"
+  },
+  {
+    "id": 1765358785925,
+    "name": "Manuel Ibarra",
+    "email": "manuelibarra@gmail.com",
+    "password": "1234",
+    "role": "cliente"
+  }
+]
